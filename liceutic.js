@@ -104,15 +104,6 @@ const liceutic = [
   {
     clasa: "XI",
     materie: "TIC",
-    titlu: "Introducere în HTML",
-    descriere: "Material introductiv în HTML",
-    link: "materiale/introducere-html.pdf",
-    culoare: "blue"
-  },
-  
-  {
-    clasa: "XI",
-    materie: "TIC",
     titlu: "Instrucțiuni creare document Google Docs",
     descriere: "Creare Google Docs și adăugare colaboratori",
     link: "materiale/instructiuni-docs.pdf",
@@ -146,5 +137,23 @@ const liceutic = [
     descriere: "Folderul cu fișierele necesare rezolvării subiectului de competente 1.",
     link: "materiale/examen1011.rar",
     culoare: "green"
-  }
+  },
+  
+  {
+    clasa: "XII",
+    materie: "TIC",
+    titlu: "Introducere în HTML",
+    descriere: "Material introductiv în HTML",
+    link: "materiale/introducere-html.pdf",
+    culoare: "green"
+  },
+  
+  {
+    clasa: "XII",
+    materie: "TIC",
+    titlu: "Stiluri HTML",
+    descriere: "Material introductiv în HTML",
+    link: "materiale/stiluri-html.pdf",
+    culoare: "green"
+  },
 ];
