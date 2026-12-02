@@ -156,4 +156,13 @@ const liceutic = [
     link: "materiale/stiluri-html.pdf",
     culoare: "green"
   },
+  
+  {
+    clasa: "XII",
+    materie: "TIC",
+    titlu: "Baza de date Magazin electronice",
+    descriere: "Microsoft Access",
+    link: "materiale/access-12.pdf",
+    culoare: "green"
+  },
 ];
